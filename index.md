@@ -1,5 +1,5 @@
 ---
-title: Alexandra Ruiz
+title: Lauren Coghlan
 layout: left-profile
 date: 2024-12-02
 ---
